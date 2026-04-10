@@ -1,0 +1,5 @@
+{
+    "clientId": "SinglePageApplicationClientID",
+    "domain": "yourtenant.us.auth0.com",
+    "audience": "https://your-api-identifier"
+}
